@@ -2,6 +2,8 @@
 
 An [Obsidian](https://obsidian.md) plugin that shows all notes created on the same day as the currently open note.
 
+![Example](example.png)
+
 ## Features
 
 - **Command palette action** — trigger "This Day" to see what else you created that day
